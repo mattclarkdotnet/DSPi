@@ -25,3 +25,12 @@ firmware/eclipse_build/*
 !Documentation/current_architecture.md
 !Documentation/Roadmap.md
 !Documentation/Features/*.md
+!AGENTS.md
+!DESIGN.md
+!CONTRIBUTING.md
+!CODE_OF_CONDUCT.md
+!LICENSE.md
+!ROADMAP.md
+!TESTING.md
+!PLAN.md
+!tests/*.md
